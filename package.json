@@ -1,0 +1,31 @@
+{
+  "name": "side-mark-lab",
+  "version": "3.0.3",
+  "description": "stage mark side",
+  "keywords": [
+    "computational geometry",
+    "robust arithmetic"
+  ],
+  "license": "Unlicense",
+  "type": "module",
+  "main": "index.js",
+  "module": "index.js",
+  "exports": "./index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "nextafter": "1.0.0",
+    "robust-orientation": "1.2.1"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "esm",
+    "umd"
+  ],
+  "allowScripts": {
+    "fsevents@2.3.3": true
+  }
+}
